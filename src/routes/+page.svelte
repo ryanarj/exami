@@ -1,6 +1,12 @@
 <script lang="ts">
   let activeGrade = 1;
   const grades = [1, 2, 3, 4, 5, 6];
+
+  function getOrdinalGrade(grade: number): string {
+    const suffixes = ['th', 'st', 'nd', 'rd'];
+    const v = grade % 100;
+    return grade + (suffixes[(v - 20) % 10] || suffixes[v] || suffixes[0]);
+  }
 </script>
 
 <div class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
@@ -13,7 +19,7 @@
           <span class="ml-2 text-lg text-gray-600">Learning Platform</span>
         </div>
         <div class="text-sm text-gray-500">
-          Grades 1-6
+          1st-6th Grades
         </div>
       </div>
     </div>
@@ -27,7 +33,7 @@
         Welcome to <span class="gradient-text">Exami</span>
       </h2>
       <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        Your comprehensive learning platform for grades 1 to 6. 
+        Your comprehensive learning platform for 1st to 6th grades. 
         Explore interactive lessons in Math, Science, and Grammar designed to make learning fun and engaging.
       </p>
     </div>
@@ -41,7 +47,7 @@
               class="nav-tab {activeGrade === grade ? 'active' : ''}"
               on:click={() => activeGrade = grade}
             >
-              Grade {grade}
+              {getOrdinalGrade(grade)} Grade
             </button>
           {/each}
         </nav>
@@ -52,9 +58,9 @@
         {#if activeGrade === 1}
           <div class="text-center fade-in">
             <div class="card p-8 max-w-2xl mx-auto">
-              <h2 class="text-3xl font-bold text-gray-800 mb-4">Grade 1 Learning Hub</h2>
+              <h2 class="text-3xl font-bold text-gray-800 mb-4">1st Grade Learning Hub</h2>
               <p class="text-gray-600 mb-8 text-lg">
-                Welcome to Grade 1! Explore interactive lessons in Math, Science, and Grammar designed specifically for first graders.
+                Welcome to 1st Grade! Explore interactive lessons in Math, Science, and Grammar designed specifically for first graders.
               </p>
               
               <!-- Subject Cards -->
@@ -112,15 +118,15 @@
                 href="/grade1" 
                 class="btn-primary btn-large"
               >
-                Start Learning Grade 1
+                Start Learning 1st Grade
               </a>
             </div>
           </div>
         {:else}
           <div class="text-center py-12 fade-in">
             <div class="card p-8 max-w-md mx-auto">
-              <h3 class="text-xl font-semibold text-gray-600 mb-2">Grade {activeGrade} Coming Soon!</h3>
-              <p class="text-gray-500 mb-4">We're working hard to bring you amazing content for Grade {activeGrade}.</p>
+              <h3 class="text-xl font-semibold text-gray-600 mb-2">{getOrdinalGrade(activeGrade)} Grade Coming Soon!</h3>
+              <p class="text-gray-500 mb-4">We're working hard to bring you amazing content for {getOrdinalGrade(activeGrade)} Grade.</p>
               <div class="loading h-4 w-32 mx-auto rounded"></div>
             </div>
           </div>

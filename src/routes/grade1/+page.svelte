@@ -55,7 +55,7 @@
           <span class="ml-2 text-lg text-gray-600">Learning Platform</span>
         </div>
         <div class="text-sm text-gray-500">
-          Grade 1
+          1st Grade
         </div>
       </div>
     </div>
@@ -65,7 +65,7 @@
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
     <!-- Page Header -->
     <div class="mb-8 fade-in">
-      <h1 class="text-4xl font-bold text-gray-800 mb-2">Grade 1 Learning Hub</h1>
+      <h1 class="text-4xl font-bold text-gray-800 mb-2">1st Grade Learning Hub</h1>
       <p class="text-xl text-gray-600">Choose a subject to start learning!</p>
     </div>
 
@@ -96,7 +96,7 @@
             <span class="text-3xl mr-4">{subjects.find(s => s.id === activeSubject)?.icon}</span>
             <div>
               <h2 class="text-2xl font-bold text-gray-800">{subjects.find(s => s.id === activeSubject)?.name}</h2>
-              <p class="text-gray-600">Grade 1 {subjects.find(s => s.id === activeSubject)?.name} Lessons</p>
+              <p class="text-gray-600">1st Grade {subjects.find(s => s.id === activeSubject)?.name} Lessons</p>
             </div>
           </div>
 
@@ -104,15 +104,15 @@
           <div class="mb-8">
             {#if activeSubject === 'math'}
               <div class="description-box math">
-                <p class="text-gray-700">Welcome to Grade 1 Math! Here you'll learn fundamental mathematical concepts including numbers, basic operations, shapes, and patterns. Each lesson builds upon the previous one to help you develop strong math skills.</p>
+                <p class="text-gray-700">Welcome to 1st Grade Math! Here you'll learn fundamental mathematical concepts including numbers, basic operations, shapes, and patterns. Each lesson builds upon the previous one to help you develop strong math skills.</p>
               </div>
             {:else if activeSubject === 'science'}
               <div class="description-box science">
-                <p class="text-gray-700">Explore the fascinating world of science! Discover living things, weather patterns, seasons, and simple machines. Learn to observe, question, and understand the world around you through hands-on activities.</p>
+                <p class="text-gray-700">Explore the fascinating world of 1st Grade Science! Discover living things, weather patterns, seasons, and simple machines. Learn to observe, question, and understand the world around you through hands-on activities.</p>
               </div>
             {:else if activeSubject === 'grammar'}
               <div class="description-box grammar">
-                <p class="text-gray-700">Build strong language skills with our Grammar lessons! Learn about letters, sounds, sentence structure, and basic parts of speech. Develop your reading and writing abilities through fun, interactive exercises.</p>
+                <p class="text-gray-700">Build strong language skills with our 1st Grade Grammar lessons! Learn about letters, sounds, sentence structure, and basic parts of speech. Develop your reading and writing abilities through fun, interactive exercises.</p>
               </div>
             {/if}
           </div>
