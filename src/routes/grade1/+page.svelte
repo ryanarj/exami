@@ -7,11 +7,11 @@
   ];
 
   const mathTopics = [
-    { title: 'Numbers 1-20', description: 'Learn to count and recognize numbers', completed: false },
-    { title: 'Addition', description: 'Add numbers up to 10', completed: false },
-    { title: 'Subtraction', description: 'Subtract numbers up to 10', completed: false },
-    { title: 'Shapes', description: 'Identify basic shapes', completed: false },
-    { title: 'Patterns', description: 'Recognize and create patterns', completed: false }
+    { title: 'Numbers 1-20', description: 'Learn to count and recognize numbers', completed: false, link: '/grade1/math/numbers-1-20' },
+    { title: 'Addition', description: 'Add numbers up to 10', completed: false, link: '#' },
+    { title: 'Subtraction', description: 'Subtract numbers up to 10', completed: false, link: '#' },
+    { title: 'Shapes', description: 'Identify basic shapes', completed: false, link: '#' },
+    { title: 'Patterns', description: 'Recognize and create patterns', completed: false, link: '#' }
   ];
 
   const scienceTopics = [
@@ -101,13 +101,19 @@
           </div>
 
           <!-- Subject Description -->
-          <div class="mb-8 p-4 bg-gray-50 rounded-lg border border-gray-200">
+          <div class="mb-8">
             {#if activeSubject === 'math'}
-              <p class="text-gray-700">Welcome to Grade 1 Math! Here you'll learn fundamental mathematical concepts including numbers, basic operations, shapes, and patterns. Each lesson builds upon the previous one to help you develop strong math skills.</p>
+              <div class="description-box math">
+                <p class="text-gray-700">Welcome to Grade 1 Math! Here you'll learn fundamental mathematical concepts including numbers, basic operations, shapes, and patterns. Each lesson builds upon the previous one to help you develop strong math skills.</p>
+              </div>
             {:else if activeSubject === 'science'}
-              <p class="text-gray-700">Explore the fascinating world of science! Discover living things, weather patterns, seasons, and simple machines. Learn to observe, question, and understand the world around you through hands-on activities.</p>
+              <div class="description-box science">
+                <p class="text-gray-700">Explore the fascinating world of science! Discover living things, weather patterns, seasons, and simple machines. Learn to observe, question, and understand the world around you through hands-on activities.</p>
+              </div>
             {:else if activeSubject === 'grammar'}
-              <p class="text-gray-700">Build strong language skills with our Grammar lessons! Learn about letters, sounds, sentence structure, and basic parts of speech. Develop your reading and writing abilities through fun, interactive exercises.</p>
+              <div class="description-box grammar">
+                <p class="text-gray-700">Build strong language skills with our Grammar lessons! Learn about letters, sounds, sentence structure, and basic parts of speech. Develop your reading and writing abilities through fun, interactive exercises.</p>
+              </div>
             {/if}
           </div>
 
@@ -122,9 +128,15 @@
                   </span>
                 </div>
                 <p class="text-sm text-gray-600 mb-3">{topic.description}</p>
-                <button class="btn-primary btn-small">
-                  Start Lesson
-                </button>
+                {#if topic.link && topic.link !== '#'}
+                  <a href={topic.link} class="btn-primary btn-small">
+                    Start Lesson
+                  </a>
+                {:else}
+                  <button class="btn-primary btn-small" disabled>
+                    Coming Soon
+                  </button>
+                {/if}
               </div>
             {/each}
           </div>

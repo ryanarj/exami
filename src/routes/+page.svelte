@@ -65,7 +65,9 @@
                     <span class="text-2xl mr-3">📐</span>
                     <h3 class="text-xl font-semibold text-blue-800">Math</h3>
                   </div>
-                  <p class="text-blue-700 mb-4">Learn numbers, counting, and basic operations</p>
+                  <div class="description-box math">
+                    <p class="text-blue-700">Learn numbers, counting, and basic operations</p>
+                  </div>
                   <ul class="text-sm text-blue-600 space-y-1">
                     <li>• Numbers 1-20</li>
                     <li>• Addition & Subtraction</li>
@@ -79,7 +81,9 @@
                     <span class="text-2xl mr-3">🔬</span>
                     <h3 class="text-xl font-semibold text-green-800">Science</h3>
                   </div>
-                  <p class="text-green-700 mb-4">Explore the world around you</p>
+                  <div class="description-box science">
+                    <p class="text-green-700">Explore the world around you</p>
+                  </div>
                   <ul class="text-sm text-green-600 space-y-1">
                     <li>• Living Things</li>
                     <li>• Weather & Seasons</li>
@@ -93,7 +97,9 @@
                     <span class="text-2xl mr-3">📝</span>
                     <h3 class="text-xl font-semibold text-purple-800">Grammar</h3>
                   </div>
-                  <p class="text-purple-700 mb-4">Build strong language skills</p>
+                  <div class="description-box grammar">
+                    <p class="text-purple-700">Build strong language skills</p>
+                  </div>
                   <ul class="text-sm text-purple-600 space-y-1">
                     <li>• Letters & Sounds</li>
                     <li>• Simple Sentences</li>
