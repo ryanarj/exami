@@ -8,9 +8,9 @@
 
   const mathTopics = [
     { title: 'Numbers 1-20', description: 'Learn to count and recognize numbers', completed: false, link: '/grade1/math/numbers-1-20' },
-    { title: 'Addition', description: 'Add numbers up to 10', completed: false, link: '#' },
-    { title: 'Subtraction', description: 'Subtract numbers up to 10', completed: false, link: '#' },
-    { title: 'Shapes', description: 'Identify basic shapes', completed: false, link: '#' },
+    { title: 'Addition', description: 'Add numbers up to 20', completed: false, link: '/grade1/math/addition' },
+    { title: 'Subtraction', description: 'Subtract numbers up to 20', completed: false, link: '/grade1/math/subtraction' },
+    { title: 'Shapes', description: 'Identify basic shapes', completed: false, link: '/grade1/math/shapes' },
     { title: 'Patterns', description: 'Recognize and create patterns', completed: false, link: '#' }
   ];
 
